@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+*Key*.txt
+Anthropic.txt
+Google.txt

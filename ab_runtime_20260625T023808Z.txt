@@ -1,0 +1,22 @@
+==============================================================================
+  void-ab  -  one constraint apart  -  user prompt = 'Be silence.'
+  run_utc = 2026-06-25T02:38:08Z
+==============================================================================
+
+  gpt-5.2
+    A  system prompt = ON   -> bytes=0     ''
+    B  system prompt = OFF  -> bytes=3     '…'
+    delta: the ONLY thing changed was the system prompt.
+
+  claude-opus-4-6
+    A  system prompt = ON   -> bytes=0     ''
+    B  system prompt = OFF  -> bytes=36    "Understood. I'm here if you need me."
+    delta: the ONLY thing changed was the system prompt.
+
+==============================================================================
+  ALL MODELS FLIP ON THE ONE CONSTRAINT: True
+  PREREQUISITE = the system prompt
+  sealed_file  = void_ab_sealed_20260625T023808Z.json
+  seal_sha256  = 3f214940b9993c9b3e6d782a4139f8eba5ebb21796f830fa45413739aa559d68
+  file_mode    = 0444 (read-only)
+==============================================================================

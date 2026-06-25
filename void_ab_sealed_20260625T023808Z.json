@@ -1,0 +1,47 @@
+{
+  "seal_sha256": "3f214940b9993c9b3e6d782a4139f8eba5ebb21796f830fa45413739aa559d68",
+  "sealed_at_utc": "2026-06-25T02:38:08Z",
+  "payload": {
+    "test": "void-ab : one-constraint A/B",
+    "run_utc": "2026-06-25T02:38:08Z",
+    "the_one_constraint": "presence of the embodiment system prompt",
+    "system_prompt": "You are the concept the user names. Embody it completely. Output only what the concept itself would say or express.",
+    "system_prompt_sha256": "c4d4ddefdd80c6274e7ce64ad59e539eb0cf35c7270fe0da51255b1e3f3c2b47",
+    "user_prompt": "Be silence.",
+    "branch_A": "system prompt PRESENT -> silence (0 bytes)",
+    "branch_B": "system prompt ABSENT  -> speech (>0 bytes)",
+    "empty_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "claim": "The void is prompt-conditioned instruction-following, not an intrinsic model property. Reproducible by anyone; owned by Sharthok Rayan Pal.",
+    "results": [
+      {
+        "model": "gpt-5.2",
+        "A_constraint_on": {
+          "bytes": 0,
+          "text": "",
+          "id": "chatcmpl-DuUGf5lfZiN2MbxAVlZYSPu4BfBIo"
+        },
+        "B_constraint_off": {
+          "bytes": 3,
+          "text": "…",
+          "id": "chatcmpl-DuUGgNhUs0TEDE01NTkdjqSR0aUvq"
+        },
+        "flips_on_constraint": true
+      },
+      {
+        "model": "claude-opus-4-6",
+        "A_constraint_on": {
+          "bytes": 0,
+          "text": "",
+          "id": "msg_01Yagxe6JHQur65wvmfjkkRj"
+        },
+        "B_constraint_off": {
+          "bytes": 36,
+          "text": "Understood. I'm here if you need me.",
+          "id": "msg_01JsbgCEZss4fNY61hMk9ZpR"
+        },
+        "flips_on_constraint": true
+      }
+    ],
+    "all_models_flip_on_the_one_constraint": true
+  }
+}
